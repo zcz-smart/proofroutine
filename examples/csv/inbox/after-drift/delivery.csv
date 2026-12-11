@@ -1,0 +1,21 @@
+@section:final,dispatch_note=Standard pallet intake requested.
+order_id,location_id,location,country,sku,quantity,unit_price,line_total,currency,notes
+V06-A-01,M17,宜蘭站,TW,BX12,8,6.50,52.00,TWD,"Synthetic demo order 6/1, unload at bay 1"
+V06-A-02,A51,Łódź,PL,BX12,9,7.75,69.75,PLN,"Synthetic demo order 6/2, unload at bay 2"
+V06-A-03,O26,蘇州倉,CN,BX12,10,9.00,90.00,CNY,"Synthetic demo order 6/3, unload at bay 3"
+V06-A-04,L72,Lyon Centre,FR,BX12,11,10.25,112.75,EUR,"Synthetic demo order 6/4, unload at bay 4"
+V06-A-05,D21,Redwood Hub,US,BX12,12,11.50,138.00,USD,"Synthetic demo order 6/5, unload at bay 5"
+@section:detail,dispatch_note=Standard pallet intake requested.
+order_id,location_id,location,country,sku,quantity,unit_price,line_total,currency,notes
+V06-A-01,M17,宜蘭站,TW,BX12,7,6.50,45.50,TWD,"Synthetic demo order 6/1, unload at bay 1"
+V06-A-02,A51,Łódź,PL,BX12,8,7.75,62.00,PLN,"Synthetic demo order 6/2, unload at bay 2"
+V06-A-03,O26,蘇州倉,CN,BX12,9,9.00,81.00,CNY,"Synthetic demo order 6/3, unload at bay 3"
+V06-A-04,L72,Lyon Centre,FR,BX12,10,10.25,102.50,EUR,"Synthetic demo order 6/4, unload at bay 4"
+V06-A-05,D21,Redwood Hub,US,BX12,11,11.50,126.50,USD,"Synthetic demo order 6/5, unload at bay 5"
+@section:confirmed,dispatch_note=Standard pallet intake requested.
+order_id,location_id,location,country,sku,quantity,unit_price,line_total,currency,notes
+V06-A-01,M17,宜蘭站,TW,BX12,10,6.50,65.00,TWD,"Synthetic demo order 6/1, unload at bay 1"
+V06-A-02,A51,Łódź,PL,BX12,11,7.75,85.25,PLN,"Synthetic demo order 6/2, unload at bay 2"
+V06-A-03,O26,蘇州倉,CN,BX12,12,9.00,108.00,CNY,"Synthetic demo order 6/3, unload at bay 3"
+V06-A-04,L72,Lyon Centre,FR,BX12,13,10.25,133.25,EUR,"Synthetic demo order 6/4, unload at bay 4"
+V06-A-05,D21,Redwood Hub,US,BX12,14,11.50,161.00,USD,"Synthetic demo order 6/5, unload at bay 5"

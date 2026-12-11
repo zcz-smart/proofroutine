@@ -1,0 +1,4 @@
+Folder: records
+Document: demo-04-01.txt
+Synthetic acceptance packet 4, record 1.
+Candidate revision awaiting approval.

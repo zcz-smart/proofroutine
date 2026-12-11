@@ -1,0 +1,4 @@
+Folder: legal
+Document: demo-04-02.txt
+Synthetic acceptance packet 4, record 2.
+Candidate revision awaiting approval.

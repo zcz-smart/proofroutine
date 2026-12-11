@@ -1,0 +1,462 @@
+{
+  "csv": {
+    "practice": {
+      "status": "accepted",
+      "header": [
+        "order_id",
+        "location_id",
+        "location",
+        "country",
+        "sku",
+        "quantity",
+        "unit_price",
+        "line_total",
+        "currency",
+        "notes"
+      ],
+      "rows": [
+        [
+          "V01-A-01",
+          "M17",
+          "宜蘭站",
+          "TW",
+          "BX12",
+          "2",
+          "6.50",
+          "13.00",
+          "TWD",
+          "Synthetic demo order 1/1, unload at bay 1"
+        ],
+        [
+          "V01-A-02",
+          "A51",
+          "Łódź",
+          "PL",
+          "BX12",
+          "3",
+          "7.75",
+          "23.25",
+          "PLN",
+          "Synthetic demo order 1/2, unload at bay 2"
+        ],
+        [
+          "V01-A-03",
+          "O26",
+          "蘇州倉",
+          "CN",
+          "BX12",
+          "4",
+          "9.00",
+          "36.00",
+          "CNY",
+          "Synthetic demo order 1/3, unload at bay 3"
+        ],
+        [
+          "V01-A-04",
+          "L72",
+          "Lyon Centre",
+          "FR",
+          "BX12",
+          "5",
+          "10.25",
+          "51.25",
+          "EUR",
+          "Synthetic demo order 1/4, unload at bay 4"
+        ],
+        [
+          "V01-A-05",
+          "D21",
+          "Redwood Hub",
+          "US",
+          "BX12",
+          "6",
+          "11.50",
+          "69.00",
+          "USD",
+          "Synthetic demo order 1/5, unload at bay 5"
+        ]
+      ]
+    },
+    "review": {
+      "status": "accepted",
+      "header": [
+        "order_id",
+        "location_id",
+        "location",
+        "country",
+        "sku",
+        "quantity",
+        "unit_price",
+        "line_total",
+        "currency",
+        "notes"
+      ],
+      "rows": [
+        [
+          "V02-A-01",
+          "M17",
+          "宜蘭站",
+          "TW",
+          "BX12",
+          "3",
+          "6.50",
+          "19.50",
+          "TWD",
+          "Synthetic demo order 2/1, unload at bay 1"
+        ],
+        [
+          "V02-A-02",
+          "A51",
+          "Łódź",
+          "PL",
+          "BX12",
+          "4",
+          "7.75",
+          "31.00",
+          "PLN",
+          "Synthetic demo order 2/2, unload at bay 2"
+        ],
+        [
+          "V02-A-03",
+          "O26",
+          "蘇州倉",
+          "CN",
+          "BX12",
+          "5",
+          "9.00",
+          "45.00",
+          "CNY",
+          "Synthetic demo order 2/3, unload at bay 3"
+        ],
+        [
+          "V02-A-04",
+          "L72",
+          "Lyon Centre",
+          "FR",
+          "BX12",
+          "6",
+          "10.25",
+          "61.50",
+          "EUR",
+          "Synthetic demo order 2/4, unload at bay 4"
+        ],
+        [
+          "V02-A-05",
+          "D21",
+          "Redwood Hub",
+          "US",
+          "BX12",
+          "7",
+          "11.50",
+          "80.50",
+          "USD",
+          "Synthetic demo order 2/5, unload at bay 5"
+        ]
+      ]
+    },
+    "reuse": {
+      "status": "accepted",
+      "header": [
+        "order_id",
+        "location_id",
+        "location",
+        "country",
+        "sku",
+        "quantity",
+        "unit_price",
+        "line_total",
+        "currency",
+        "notes"
+      ],
+      "rows": [
+        [
+          "V03-A-01",
+          "M17",
+          "宜蘭站",
+          "TW",
+          "BX12",
+          "4",
+          "6.50",
+          "26.00",
+          "TWD",
+          "Synthetic demo order 3/1, unload at bay 1"
+        ],
+        [
+          "V03-A-02",
+          "A51",
+          "Łódź",
+          "PL",
+          "BX12",
+          "5",
+          "7.75",
+          "38.75",
+          "PLN",
+          "Synthetic demo order 3/2, unload at bay 2"
+        ],
+        [
+          "V03-A-03",
+          "O26",
+          "蘇州倉",
+          "CN",
+          "BX12",
+          "6",
+          "9.00",
+          "54.00",
+          "CNY",
+          "Synthetic demo order 3/3, unload at bay 3"
+        ],
+        [
+          "V03-A-04",
+          "L72",
+          "Lyon Centre",
+          "FR",
+          "BX12",
+          "7",
+          "10.25",
+          "71.75",
+          "EUR",
+          "Synthetic demo order 3/4, unload at bay 4"
+        ],
+        [
+          "V03-A-05",
+          "D21",
+          "Redwood Hub",
+          "US",
+          "BX12",
+          "8",
+          "11.50",
+          "92.00",
+          "USD",
+          "Synthetic demo order 3/5, unload at bay 5"
+        ]
+      ]
+    },
+    "held": {
+      "status": "held"
+    },
+    "drift": {
+      "status": "accepted",
+      "header": [
+        "order_id",
+        "location_id",
+        "location",
+        "country",
+        "sku",
+        "quantity",
+        "unit_price",
+        "line_total",
+        "currency",
+        "notes"
+      ],
+      "rows": [
+        [
+          "V05-A-01",
+          "M17",
+          "宜蘭站",
+          "TW",
+          "BX12",
+          "6",
+          "6.50",
+          "39.00",
+          "TWD",
+          "Synthetic demo order 5/1, unload at bay 1"
+        ],
+        [
+          "V05-A-02",
+          "A51",
+          "Łódź",
+          "PL",
+          "BX12",
+          "7",
+          "7.75",
+          "54.25",
+          "PLN",
+          "Synthetic demo order 5/2, unload at bay 2"
+        ],
+        [
+          "V05-A-03",
+          "O26",
+          "蘇州倉",
+          "CN",
+          "BX12",
+          "8",
+          "9.00",
+          "72.00",
+          "CNY",
+          "Synthetic demo order 5/3, unload at bay 3"
+        ],
+        [
+          "V05-A-04",
+          "L72",
+          "Lyon Centre",
+          "FR",
+          "BX12",
+          "9",
+          "10.25",
+          "92.25",
+          "EUR",
+          "Synthetic demo order 5/4, unload at bay 4"
+        ],
+        [
+          "V05-A-05",
+          "D21",
+          "Redwood Hub",
+          "US",
+          "BX12",
+          "10",
+          "11.50",
+          "115.00",
+          "USD",
+          "Synthetic demo order 5/5, unload at bay 5"
+        ]
+      ]
+    },
+    "after-drift": {
+      "status": "accepted",
+      "header": [
+        "order_id",
+        "location_id",
+        "location",
+        "country",
+        "sku",
+        "quantity",
+        "unit_price",
+        "line_total",
+        "currency",
+        "notes"
+      ],
+      "rows": [
+        [
+          "V06-A-01",
+          "M17",
+          "宜蘭站",
+          "TW",
+          "BX12",
+          "7",
+          "6.50",
+          "45.50",
+          "TWD",
+          "Synthetic demo order 6/1, unload at bay 1"
+        ],
+        [
+          "V06-A-02",
+          "A51",
+          "Łódź",
+          "PL",
+          "BX12",
+          "8",
+          "7.75",
+          "62.00",
+          "PLN",
+          "Synthetic demo order 6/2, unload at bay 2"
+        ],
+        [
+          "V06-A-03",
+          "O26",
+          "蘇州倉",
+          "CN",
+          "BX12",
+          "9",
+          "9.00",
+          "81.00",
+          "CNY",
+          "Synthetic demo order 6/3, unload at bay 3"
+        ],
+        [
+          "V06-A-04",
+          "L72",
+          "Lyon Centre",
+          "FR",
+          "BX12",
+          "10",
+          "10.25",
+          "102.50",
+          "EUR",
+          "Synthetic demo order 6/4, unload at bay 4"
+        ],
+        [
+          "V06-A-05",
+          "D21",
+          "Redwood Hub",
+          "US",
+          "BX12",
+          "11",
+          "11.50",
+          "126.50",
+          "USD",
+          "Synthetic demo order 6/5, unload at bay 5"
+        ]
+      ]
+    }
+  },
+  "filing": {
+    "practice": {
+      "status": "accepted",
+      "directories": [
+        "accounts",
+        "legal",
+        "records"
+      ],
+      "files": {
+        "records/demo-01-01.txt": "99f00bb4d0d8ccd74f30366b82b8df1015c8863266e739861845aba5f864a6ab",
+        "legal/demo-01-02.txt": "95a4eafbe26e88276d1401b51338848a8287ecc34ed068b2204bf077ee62729d",
+        "accounts/demo-01-03.txt": "77370ddad056b83d05a0fc8fcae3db831d1134adff374b5ee289aa9f5d6b2c48"
+      }
+    },
+    "review": {
+      "status": "accepted",
+      "directories": [
+        "accounts",
+        "legal",
+        "records"
+      ],
+      "files": {
+        "records/demo-02-01.txt": "82f347148f132f886ddef38762c096bc9122b108755a78b658065b5fc0968e69",
+        "legal/demo-02-02.txt": "340f0dce527acee46ffa42caa912a9a8c3c8055c2ebc007fdf4b4af7a31dcbfa",
+        "accounts/demo-02-03.txt": "d5bdff07168e0d32f2a40e5c5c3cdee00271fad8a95b94009d99de9727ae39e6"
+      }
+    },
+    "reuse": {
+      "status": "accepted",
+      "directories": [
+        "accounts",
+        "legal",
+        "records"
+      ],
+      "files": {
+        "records/demo-03-01.txt": "b5ebebfbf59a3ca5d5a94173794049387972838b6a27c534b98991b5ea61fe33",
+        "legal/demo-03-02.txt": "c8dcbdc83380230333308d24b65f81c4393b466c9210506485f110ed9cf844b0",
+        "accounts/demo-03-03.txt": "2a8b1fe1a249fdcf3e5ad2e5a9c010bbf312990c8d71789bbce2b5b4a1fdb7a2"
+      }
+    },
+    "held": {
+      "status": "held"
+    },
+    "drift": {
+      "status": "accepted",
+      "directories": [
+        "accounts",
+        "legal",
+        "records"
+      ],
+      "files": {
+        "records/demo-05-01.txt": "0cf4b528d500bfe787f2ab6af27e20095b8de3a55be3b11c771307f08f8688ca",
+        "legal/demo-05-02.txt": "a837011d9e1457c5360dd695851f9e054f8cc8e55240b5d2f31be15eb1e60a4c",
+        "accounts/demo-05-03.txt": "69fd1733e218163ed12843dba65e644571b21ad7bf5b7505f96e57ad9813da1b"
+      }
+    },
+    "after-drift": {
+      "status": "accepted",
+      "directories": [
+        "accounts",
+        "legal",
+        "records"
+      ],
+      "files": {
+        "records/demo-06-01.txt": "b6c99546b28e813477553c2872e73ee9f4a3a8b978a06f0e683d6b4679ff9511",
+        "legal/demo-06-02.txt": "faf18b8f0eb0e232508bc73c75b5ab91e303f10726adb1e152e045d9c2cc5058",
+        "accounts/demo-06-03.txt": "dc486dac649d5e004530c833a168265cb12271acc6e614a241e188284ab14396"
+      }
+    }
+  }
+}

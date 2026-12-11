@@ -1,0 +1,4 @@
+Folder: accounts
+Document: demo-06-03.txt
+Synthetic acceptance packet 6, record 3.
+Candidate revision awaiting approval.

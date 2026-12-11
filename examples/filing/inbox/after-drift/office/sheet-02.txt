@@ -1,0 +1,3 @@
+Folder: legal
+Document: demo-06-02.txt
+Synthetic acceptance packet 6, record 2.

@@ -1,0 +1,18 @@
+# Copy this section to your Codex config.toml and replace the three paths.
+[mcp_servers.experience]
+command = "C:/agent-experience/.venv/Scripts/python.exe"
+args = ["-B", "-E", "-m", "release_v1.server", "--workspace", "C:/agent-experience/demo-work"]
+cwd = "C:/agent-experience"
+startup_timeout_sec = 25
+tool_timeout_sec = 45
+required = true
+enabled_tools = ["process_delivery", "review_candidate", "explain_delivery"]
+
+[mcp_servers.experience.tools.process_delivery]
+approval_mode = "approve"
+
+[mcp_servers.experience.tools.review_candidate]
+approval_mode = "approve"
+
+[mcp_servers.experience.tools.explain_delivery]
+approval_mode = "approve"
