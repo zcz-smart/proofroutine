@@ -1,0 +1,3 @@
+# Keep release fixtures byte-identical to their independent manifests and the ZIP.
+/examples/** -text
+/LICENSE -text
