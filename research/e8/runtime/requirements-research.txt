@@ -1,0 +1,6 @@
+cryptography==46.0.7
+langchain-core==1.9.4
+langgraph==1.0.5
+llama-index-core==0.14.26
+pypi-attestations==0.0.27
+sigstore==3.6.7

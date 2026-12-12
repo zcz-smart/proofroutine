@@ -1,3 +1,12 @@
+# E8 · 1.0.0rc8 研究预发布
+
+[说明与本地复核](research/e8/README.zh-CN.md) · [Research preview](research/e8/) · [下载与校验值](https://github.com/zcz-smart/proofroutine/releases/tag/e8-1.0.0rc8)
+
+- 在独立目录提供整合版源码和运行包，保留 v1.0.0 快速入门和稳定版下载。
+- 允许模型在取得许可和原方法的核查结果后重新判断，分开提交修改和适用条件。
+- 增加签名经验离线回放与按换批和间隔抽查的可选策略，默认权限和交付规则保持不变。
+- 新增可复现打包、47 项接口测试、重启和撤回示例。研究范围与限制见上方说明。
+
 # 1.0.0 变更记录
 
 - 将 ProofRoutine 的 Apache License 2.0 正文纳入源码与便携包。

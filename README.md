@@ -8,6 +8,8 @@ ProofRoutine saves a way of doing a task only after it passes an independent che
 
 [简体中文](README.zh-CN.md) · [Verification](docs/verification.md) · [Changelog](CHANGELOG.md) · [Distribution](DISTRIBUTION.md) · [Apache-2.0](LICENSE)
 
+> **New research preview** · [ProofRoutine E8 (1.0.0rc8)](research/e8/) adds evidence-based reconsideration, independently reviewed revisions and frozen replay. [Download E8](https://github.com/zcz-smart/proofroutine/releases/tag/e8-1.0.0rc8). The quickstart below uses stable v1.0.0.
+
 [![38-second demo showing CSV import, independent review, and card reuse in a new Codex session](docs/assets/proofroutine-csv-demo.gif)](docs/assets/proofroutine-csv-demo.mp4)
 
 *Real Codex CLI tool results on a synthetic CSV sample. Waiting time was shortened for the replay.*

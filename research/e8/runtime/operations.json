@@ -1,0 +1,220 @@
+{
+  "default": "core",
+  "extensions": {
+    "langgraph": {
+      "langchain-core": "1.9.4",
+      "langgraph": "1.0.5"
+    },
+    "llamaindex": {
+      "llama-index-core": "0.14.26"
+    },
+    "mcp": {
+      "mcp": "2.3.0"
+    },
+    "release": {
+      "pypi-attestations": "0.0.27",
+      "sigstore": "3.6.7"
+    },
+    "signatures": {
+      "cryptography": "46.0.7"
+    }
+  },
+  "interpreters": [
+    "audit/1",
+    "discovery/1",
+    "pipeline/1",
+    "composed/v1"
+  ],
+  "online_model": false,
+  "operations": {
+    "T01": {
+      "entry": "compat:ExperienceWorkspace.process",
+      "mode": "core",
+      "version": 1
+    },
+    "T02": {
+      "entry": "compat:ScopedWorkspace.process",
+      "mode": "core",
+      "version": 1
+    },
+    "T03": {
+      "entry": "candidate.domains:preview",
+      "mode": "core",
+      "version": 1
+    },
+    "T04": {
+      "entry": "learning.workspace:Workspace.propose_conditions",
+      "mode": "research",
+      "version": 1
+    },
+    "T05": {
+      "entry": "learning.plans:demonstrate",
+      "mode": "research",
+      "version": 1
+    },
+    "T06": {
+      "entry": "learning.plans:search",
+      "mode": "optional",
+      "version": 1
+    },
+    "T07": {
+      "entry": "learning.release:ReleaseLearning.qualify",
+      "mode": "research",
+      "version": 1
+    },
+    "T08": {
+      "entry": "learning.diagnosis:DiagnosticService.investigate",
+      "mode": "optional",
+      "version": 1
+    },
+    "T09": {
+      "entry": "learning.plans:restore",
+      "mode": "research",
+      "version": 1
+    },
+    "T10": {
+      "entry": "learning.diagnosis:diagnose",
+      "mode": "research",
+      "version": 1
+    },
+    "T11": {
+      "entry": "candidate.domains:calendar",
+      "mode": "research",
+      "version": 1
+    },
+    "T12": {
+      "entry": "learning.bridges:bridge",
+      "mode": "optional",
+      "version": 1
+    },
+    "T13": {
+      "entry": "continuity.recovery:Recovery.review",
+      "mode": "research",
+      "version": 1
+    },
+    "T14": {
+      "entry": "candidate.domains:absent",
+      "mode": "research",
+      "version": 1
+    },
+    "T15": {
+      "entry": "candidate.domains:verify_manifest",
+      "mode": "optional",
+      "version": 1
+    },
+    "T16": {
+      "entry": "!experience_core.replacement_witness:decide",
+      "mode": "research",
+      "version": 1
+    },
+    "T17": {
+      "entry": "candidate.domains:locate",
+      "mode": "research",
+      "version": 1
+    },
+    "T18": {
+      "entry": "candidate.domains:reconcile",
+      "mode": "research",
+      "version": 1
+    },
+    "T19": {
+      "entry": "learning.workspace:Relations.discover",
+      "mode": "optional",
+      "version": 1
+    },
+    "T20": {
+      "entry": "!experience_core.receipt_choices:compare_explanations",
+      "mode": "optional",
+      "version": 1
+    },
+    "T21": {
+      "entry": "learning.qualification:Qualification.daily",
+      "mode": "optional",
+      "version": 1
+    },
+    "T22": {
+      "entry": "learning.registry:Registry.trial",
+      "mode": "research",
+      "version": 1
+    },
+    "T23": {
+      "entry": "continuity.inbox:Inbox.receive",
+      "mode": "research",
+      "version": 1
+    },
+    "T24": {
+      "entry": "continuity.dependencies:Dependencies.observe",
+      "mode": "research",
+      "version": 1
+    },
+    "T25": {
+      "entry": "continuity.publication:Publication.validate",
+      "mode": "research",
+      "version": 1
+    },
+    "T26": {
+      "entry": "continuity.strategy:Strategies.decide",
+      "mode": "shadow",
+      "version": 1
+    },
+    "T27": {
+      "entry": "continuity.strategy:Strategies.observe",
+      "mode": "shadow",
+      "version": 1
+    },
+    "T28": {
+      "entry": "continuity.recovery:Recovery.rollback",
+      "mode": "research",
+      "version": 1
+    },
+    "T29": {
+      "entry": "continuity.delivery:Desk.take",
+      "mode": "research",
+      "version": 1
+    },
+    "T30": {
+      "entry": "continuity.delivery:Desk.batch",
+      "mode": "research",
+      "version": 1
+    },
+    "T31": {
+      "entry": "continuity.dependencies:Dependencies.select",
+      "mode": "research",
+      "version": 1
+    },
+    "T32": {
+      "entry": "candidate.paired:PairedAudit.measure",
+      "mode": "research",
+      "version": 1
+    },
+    "T33": {
+      "entry": "continuity.planning:plan",
+      "mode": "optional",
+      "version": 1
+    },
+    "T34": {
+      "entry": "continuity.finance:Account.settle",
+      "mode": "research",
+      "version": 1
+    },
+    "T35": {
+      "entry": "continuity.finance:Account.book",
+      "mode": "optional",
+      "version": 1
+    },
+    "T36": {
+      "entry": "candidate.paired:PairedAudit.observe",
+      "mode": "research",
+      "version": 1
+    },
+    "T37": {
+      "entry": "candidate.paired:PairedAudit.report",
+      "mode": "research",
+      "version": 1
+    }
+  },
+  "package": "1.0.0rc8",
+  "protocol": 1,
+  "python": "3.12.7",
+  "schema": 1
+}

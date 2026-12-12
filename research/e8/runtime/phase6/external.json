@@ -1,0 +1,94 @@
+{
+  "authorization": null,
+  "changes": null,
+  "environment": null,
+  "failures": null,
+  "help": null,
+  "holdout": null,
+  "independent": null,
+  "manual": null,
+  "minutes": null,
+  "no_answers": null,
+  "no_core_changes": null,
+  "no_hidden_tools": null,
+  "package_sha256": null,
+  "participant": null,
+  "review_record": null,
+  "reviewer": null,
+  "steps": [
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "proposal",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "positive",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "near",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "old",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "freeze",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "restart",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "reuse",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "pause",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "revalidate",
+      "passed": null,
+      "sha256": null
+    },
+    {
+      "artifact": null,
+      "minutes": null,
+      "name": "recover",
+      "passed": null,
+      "sha256": null
+    }
+  ],
+  "metrics": null,
+  "tools": null,
+  "costs": null,
+  "adapter_lines": null
+}

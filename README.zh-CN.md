@@ -6,6 +6,8 @@
 
 [English](README.md) · [验收与复现](docs/verification.md) · [版本变更](CHANGELOG.md) · [分发说明](DISTRIBUTION.md) · [Apache-2.0 许可证](LICENSE)
 
+> **最新研究版** · [ProofRoutine E8（1.0.0rc8）](research/e8/README.zh-CN.md) 支持查证后重新判断、独立验卡和关模型复用。[下载 E8](https://github.com/zcz-smart/proofroutine/releases/tag/e8-1.0.0rc8)。下方快速入门继续使用稳定版 v1.0.0。
+
 [![38 秒演示，从 CSV 导入到独立验卡，再到重启 Codex 后复用已验经验](docs/assets/proofroutine-csv-demo.gif)](docs/assets/proofroutine-csv-demo.mp4)
 
 *演示取自真实 Codex CLI 会话，使用合成 CSV，已剪去等待。*
