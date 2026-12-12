@@ -37,6 +37,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install E8 verification dependency
-        run: python -m pip install --only-binary=:all: cryptography==46.0.7
+        run: |
+          python -m pip install --only-binary=:all: cryptography==46.0.7
       - name: Rebuild E8 and test an isolated extraction
         run: python -B -X utf8 research/e8/verify.py
